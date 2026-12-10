@@ -1,0 +1,23 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0E1C34"/>
+      <stop offset="100%" stop-color="#1C3866"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C8A24A"/>
+      <stop offset="100%" stop-color="#E7C97B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="420" fill="url(#bg)"/>
+  <circle cx="710" cy="70" r="170" fill="#C8A24A" fill-opacity="0.09"/>
+  <circle cx="90" cy="370" r="130" fill="#FFFFFF" fill-opacity="0.04"/>
+  <rect x="44" y="42" width="118" height="32" rx="16" fill="#C8A24A" fill-opacity="0.18" stroke="#C8A24A" stroke-opacity="0.55"/>
+  <text x="103" y="63" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#E7C97B" text-anchor="middle">EJ-DTR-11</text>
+  <g transform="translate(610, 125) scale(4.5)" fill="url(#gold)" fill-opacity="0.92"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/></g>
+  <rect x="44" y="218" width="64" height="4" rx="2" fill="url(#gold)"/>
+  <text x="44" y="268" font-family="Segoe UI, Arial, sans-serif" font-size="34" font-weight="700" fill="#FFFFFF">Derecho Tributario</text>
+  <text x="44" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#CBD5E1">SUNAT • Planeamiento Fiscal</text>
+  <text x="44" y="378" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" letter-spacing="2" fill="#C8A24A">ESCUELA JURÍDICA</text>
+</svg>
+

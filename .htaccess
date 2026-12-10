@@ -1,0 +1,5 @@
+# Raiz del proyecto: no listar archivos
+Options -Indexes
+<IfModule mod_dir.c>
+    DirectoryIndex index.php
+</IfModule>

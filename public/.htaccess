@@ -1,0 +1,13 @@
+# Carpeta publica de Matricula EJ Asistida
+Options -Indexes
+
+<IfModule mod_dir.c>
+    DirectoryIndex index.php
+</IfModule>
+
+# Evita que se listen o descarguen archivos sensibles
+<FilesMatch "\.(sql|md|log|ini)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+</FilesMatch>
